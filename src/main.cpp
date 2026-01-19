@@ -5,6 +5,7 @@
 // -发送数据
 // -接受数据，做出响应
 #include <Arduino.h>
+#include "1.h"
 
 // 初始化函数
 void setup() {
@@ -22,4 +23,7 @@ void loop() {
   Serial.println("正在发送数据");
   // 接受数据，做出响应
   Serial.println("正在接受数据，做出响应");
+  int result = test();
+  Serial.print("测试函数返回值: ");
+  Serial.println(result);
 }
